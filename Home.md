@@ -13,12 +13,28 @@ VeraCloud _Tempo_ consists of JavaEE-based runtime deployed as a [Web Applicatio
 
 Once VeraCloud _Tempo_ is running, point a local browser at `http://localhost:8080/tempo`.
 
- 1. Add an Inject node
+ 1. **Add an Inject node**
 
-The Inject node allows you to inject messages into a flow, either by clicking the button on the node, or by setting a time interval between injects.
+    The Inject node allows you to inject messages into a flow, either by clicking the button on the node, or by setting a time interval between injects.
 
-Drag one onto the workspace from the palette.
+    Drag one onto the workspace from the palette.
 
-Open the sidebar (Ctrl-Space, or via the dropdown menu) and select the info tab.
+    Open the sidebar (Ctrl-Space, or via the dropdown menu) and select the info tab.
 
-Select the newly added Inject node to see information about its properties and a description of what it does (Figure 1).
+    Select the newly added Inject node to see information about its properties and a description of what it does.
+
+ 2. **Add a Debug node**
+
+    The Debug node causes any message to displayed in the Debug sidebar. By default, it just displays the payload of the message, but it is possible to display the entire message object.
+
+ 3. **Wire the two together**
+
+    Connect the Inject and Debug nodes together by dragging between the output port of one to the input port of the other.
+
+ 4. **Deploy**
+
+    At this point, the nodes only exists in the editor and must be deployed to the server.
+
+    Click the deploy button.
+
+    With the Debug sidebar tab selected, click the Inject button. You should see numbers appear in the sidebar. By default, the Inject node uses the number of milliseconds since January 1sr, 1970 as its payload.
