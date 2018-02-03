@@ -125,5 +125,6 @@ The flow created in this examples in represented by the following JSON. It can b
   }
 ]
 ```
-    [[screenshots/tempo4.png]]
-    ###### Figure 4. Debug output from your first flow - the formatted time when you clicked the Inject node.
+
+[[screenshots/tempo4.png]]
+###### Figure 4. Debug output from your first flow - the formatted time when you clicked the Inject node.
