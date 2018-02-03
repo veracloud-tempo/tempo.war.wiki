@@ -51,6 +51,14 @@ Once VeraCloud _Tempo_ is running, point a local browser at `http://localhost:80
     Double-click on the Function node to bring up the edit dialog. Copy the code bellow into the function field:
 
     ```java
+    //@import java.util.Date;
 
+    // Create a Date object from the payload
+    Date date = new Date(msg.get("payload").getAsLong());
+
+    // Change the payload to be a formatted Date string
+    msg.set("payload", date.toString());
+
+    // Return the message so it can be sent on
+    return msg;
     ```
-
