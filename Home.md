@@ -62,3 +62,10 @@ Once VeraCloud _Tempo_ is running, point a local browser at `http://localhost:80
     // Return the message so it can be sent on
     return msg;
     ```
+
+    Click OK to close the edit dialog and then click the deploy button.
+
+    Now when you click the Inject button, the messages in the sidebar will be more readable time stamps.
+
+    [[screenshots/tempo3.png]]
+    ###### Figure 3. Debug output from your first flow - the formatted time when you clicked the Inject node.
