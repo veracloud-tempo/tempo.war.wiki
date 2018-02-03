@@ -39,5 +39,18 @@ Once VeraCloud _Tempo_ is running, point a local browser at `http://localhost:80
 
     With the Debug sidebar tab selected, click the Inject button. You should see numbers appear in the sidebar. By default, the Inject node uses the number of milliseconds since January 1sr, 1970 as its payload.
 
-[[screenshots/tempo2.png]]
-###### Figure 2. Debug output from your first flow - the time when you clicked the Inject node.
+    [[screenshots/tempo2.png]]
+    ###### Figure 2. Debug output from your first flow - the time when you clicked the Inject node.
+
+ 5. **Add a Function node**
+
+    The function node allows you to pass each message through a Java function.
+
+    Wire the function node in between the Inject and Debug node. You may need to delete the existing wire (select it and hit delete on the keyboard).
+
+    Double-click on the Function node to bring up the edit dialog. Copy the code bellow into the function field:
+
+    ```java
+
+    ```
+
