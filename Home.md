@@ -4,7 +4,7 @@ VeraCloud _Tempo_ is a flow-based programming tool. It uses a visual programming
 
 ## Runtime/Editor
 
-VeraCloud _Tempo_ consists of JavaEE-based runtime deployed as a [Web Application Resource (WAR)](https://en.wikipedia.org/wiki/WAR_(file_format)) that you point a web browser at to access the flow editor. Within the browser you create your application by dragging nodes from your palette into a workspace and start to wire them together. With a single click, the application is deployed back to the runtime where it is run.
+VeraCloud _Tempo_ consists of [JavaEE-based](http://www.oracle.com/technetwork/java/javaee/overview/index.html) runtime deployed as a [Web Application Resource (WAR)](https://en.wikipedia.org/wiki/WAR_(file_format)) that you point a web browser at to access the flow editor. Within the browser you create your application by dragging nodes from your palette into a workspace and start to wire them together. With a single click, the application is deployed back to the runtime where it is run.
 
 [[screenshots/tempo1.png]]
 ###### Figure 1. The VeraCloud _Tempo_ flow editor - showing the node palette (left), workspace (centre), info/debug sidebar (right).
