@@ -69,3 +69,11 @@ Once VeraCloud _Tempo_ is running, point a local browser at `http://localhost:80
 
     [[screenshots/tempo3.png]]
     ###### Figure 3. Debug output from your first flow - the formatted time when you clicked the Inject node.
+
+## Source
+
+The flow created in this examples in represented by the following JSON. It can be imported straight into the editor by pasting the JSON into the Import dialog (Ctrl-I via the dropdown menu).
+
+```json
+[{"id":"6af09d81.a831d4","type":"inject","z":"99334ea1.2ed5a","name":"","topic":"","payload":"","payloadType":"date","repeat":"","crontab":"","once":false,"x":214.5,"y":92,"wires":[["1db9341a.598c14"]]},{"id":"b99f0b51.195658","type":"debug","z":"99334ea1.2ed5a","name":"","active":true,"console":"false","complete":"payload","x":550,"y":220,"wires":[]},{"id":"1db9341a.598c14","type":"function","z":"99334ea1.2ed5a","name":"","func":"//@import java.util.Date;\n\n// Create a Date object from the payload\nDate date = new Date(msg.get(\"payload\").getAsLong());\n\n// Change the payload to be a formatted Date string\nmsg.set(\"payload\", date.toString());\n\n// Return the message so it can be sent on\nreturn msg;","outputs":1,"noerr":0,"x":370,"y":160,"wires":[["b99f0b51.195658"]]}]
+```
