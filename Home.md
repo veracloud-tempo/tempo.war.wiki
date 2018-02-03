@@ -38,3 +38,6 @@ Once VeraCloud _Tempo_ is running, point a local browser at `http://localhost:80
     Click the deploy button.
 
     With the Debug sidebar tab selected, click the Inject button. You should see numbers appear in the sidebar. By default, the Inject node uses the number of milliseconds since January 1sr, 1970 as its payload.
+
+[[screenshots/tempo2.png]]
+###### Figure 2. The VeraCloud _Tempo_ flow editor - showing the node palette (left), workspace (centre), info/debug sidebar (right).
